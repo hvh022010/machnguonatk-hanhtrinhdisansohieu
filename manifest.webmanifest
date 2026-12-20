@@ -1,0 +1,19 @@
+{
+  "name": "Mạch nguồn ATK – Hành trình di sản số",
+  "short_name": "Mạch nguồn ATK",
+  "description": "Khám phá di sản ATK Định Hóa qua bản đồ, AI lịch sử, trò chơi và trải nghiệm AR/VR.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f5ef",
+  "theme_color": "#123b2b",
+  "icons": [
+    {
+      "src": "./assets/atk-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
